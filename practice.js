@@ -23,7 +23,7 @@ class Vehicle{
 //getDetails(): Returns a formatted string describing the vehicle’s details.
 
   drive(distance){
-    this.milage += distance;
+    this.mileage += distance;
   }
 
   getDetails(){
@@ -51,3 +51,6 @@ vehicle3.getDetails();
 
 vehicle2.drive(375);
 vehicle2.getDetails();
+
+vehicle3.drive(475)
+vehicle3.getDetails();
